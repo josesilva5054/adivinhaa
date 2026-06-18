@@ -1,0 +1,14 @@
+body {
+    background-color: rgb(255, 247, 199);
+    display: flex;         
+    justify-content: center; 
+    align-items: center;     
+    height: 100vh;           
+    margin: 0;
+}
+
+h1 {
+    font-size: 70px;
+    text-align: center ;
+    color: rgb(153, 146, 104);
+}
